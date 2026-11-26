@@ -1,0 +1,228 @@
+{
+  "schema_version": 3,
+  "generated_at": "2026-11-26T07:50:10Z",
+  "owner": {
+    "xuid": "2533274953414009",
+    "gamertag": "Paffytaffy",
+    "rank": {
+      "display": "Onyx 1684",
+      "gamertag": "Paffytaffy",
+      "placing": false,
+      "playlist": "Ranked Arena",
+      "playlist_id": "edfef3ac-9cbe-4fa2-b949-8f29deafd483",
+      "resolved_at": "2026-09-19T07:38:49.707552Z",
+      "sub_tier": 1,
+      "tier": "Onyx",
+      "value": 1684
+    },
+    "armor": {
+      "service_tag": "PAFY",
+      "core_id": "017-001-fwl-c13d0b38",
+      "core_name": "Chimera",
+      "core_render": "core-renders/017-001-fwl-c13d0b38.png",
+      "resolved_at": "2026-09-20T19:11:23.107528Z"
+    }
+  },
+  "challenger": {
+    "xuid": "2535410164037369",
+    "gamertag": "v Astonishing",
+    "rank": {
+      "display": "Unranked",
+      "gamertag": "v Astonishing",
+      "placing": true,
+      "playlist": "Ranked Arena",
+      "playlist_id": "edfef3ac-9cbe-4fa2-b949-8f29deafd483",
+      "resolved_at": "2026-06-24T23:55:37.840460Z",
+      "sub_tier": 1,
+      "tier": "Unranked",
+      "value": -1
+    },
+    "armor": null
+  },
+  "modes": {
+    "against": {
+      "matches": 5,
+      "decider": "win_rate",
+      "winner": "challenger",
+      "early_lead": true,
+      "owner": {
+        "games": 5,
+        "wins": 1,
+        "losses": 4,
+        "ties": 0,
+        "undecided": 0,
+        "dnf": 0,
+        "win_rate": 20.0,
+        "kd": 0.81,
+        "accuracy": 54.8,
+        "headshot_pct": 68.1,
+        "damage_per_game": 5074,
+        "assists_per_game": 8.8
+      },
+      "challenger": {
+        "games": 5,
+        "wins": 4,
+        "losses": 1,
+        "ties": 0,
+        "undecided": 0,
+        "dnf": 0,
+        "win_rate": 80.0,
+        "kd": 1.26,
+        "accuracy": 51.4,
+        "headshot_pct": 71.7,
+        "damage_per_game": 5438,
+        "assists_per_game": 11.0
+      },
+      "match_types": {
+        "ranked": 4,
+        "custom": 0,
+        "social": 1
+      },
+      "by_type": {
+        "ranked": {
+          "matches": 4,
+          "decider": "win_rate",
+          "winner": "challenger",
+          "early_lead": true,
+          "owner": {
+            "games": 4,
+            "wins": 1,
+            "losses": 3,
+            "ties": 0,
+            "undecided": 0,
+            "dnf": 0,
+            "win_rate": 25.0,
+            "kd": 0.8,
+            "accuracy": 54.4,
+            "headshot_pct": 71.2,
+            "damage_per_game": 5906,
+            "assists_per_game": 10.2
+          },
+          "challenger": {
+            "games": 4,
+            "wins": 3,
+            "losses": 1,
+            "ties": 0,
+            "undecided": 0,
+            "dnf": 0,
+            "win_rate": 75.0,
+            "kd": 1.2,
+            "accuracy": 54.6,
+            "headshot_pct": 77.4,
+            "damage_per_game": 6304,
+            "assists_per_game": 13.0
+          }
+        },
+        "social": {
+          "matches": 1,
+          "decider": "win_rate",
+          "winner": "challenger",
+          "early_lead": true,
+          "owner": {
+            "games": 1,
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "undecided": 0,
+            "dnf": 0,
+            "win_rate": 0.0,
+            "kd": 0.86,
+            "accuracy": 56.5,
+            "headshot_pct": 33.3,
+            "damage_per_game": 1749,
+            "assists_per_game": 3.0
+          },
+          "challenger": {
+            "games": 1,
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "undecided": 0,
+            "dnf": 0,
+            "win_rate": 100.0,
+            "kd": 2.67,
+            "accuracy": 38.6,
+            "headshot_pct": 12.5,
+            "damage_per_game": 1975,
+            "assists_per_game": 3.0
+          }
+        }
+      }
+    },
+    "with": {
+      "matches": 2,
+      "decider": null,
+      "winner": null,
+      "early_lead": false,
+      "owner": {
+        "games": 2,
+        "wins": 2,
+        "losses": 0,
+        "ties": 0,
+        "undecided": 0,
+        "dnf": 0,
+        "win_rate": 100.0,
+        "kd": 1.53,
+        "accuracy": 59.7,
+        "headshot_pct": 72.4,
+        "damage_per_game": 3688,
+        "assists_per_game": 5.0
+      },
+      "challenger": {
+        "games": 2,
+        "wins": 2,
+        "losses": 0,
+        "ties": 0,
+        "undecided": 0,
+        "dnf": 0,
+        "win_rate": 100.0,
+        "kd": 1.21,
+        "accuracy": 55.2,
+        "headshot_pct": 69.6,
+        "damage_per_game": 3917,
+        "assists_per_game": 4.0
+      },
+      "match_types": {
+        "ranked": 2,
+        "custom": 0,
+        "social": 0
+      },
+      "by_type": {
+        "ranked": {
+          "matches": 2,
+          "decider": null,
+          "winner": null,
+          "early_lead": false,
+          "owner": {
+            "games": 2,
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "undecided": 0,
+            "dnf": 0,
+            "win_rate": 100.0,
+            "kd": 1.53,
+            "accuracy": 59.7,
+            "headshot_pct": 72.4,
+            "damage_per_game": 3688,
+            "assists_per_game": 5.0
+          },
+          "challenger": {
+            "games": 2,
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "undecided": 0,
+            "dnf": 0,
+            "win_rate": 100.0,
+            "kd": 1.21,
+            "accuracy": 55.2,
+            "headshot_pct": 69.6,
+            "damage_per_game": 3917,
+            "assists_per_game": 4.0
+          }
+        }
+      }
+    }
+  }
+}
